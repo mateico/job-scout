@@ -24,3 +24,12 @@ def test_search_returns_jobs_for_query() -> None:
 def test_search_requires_query_param() -> None:
     response = client.get("/search")
     assert response.status_code == 422
+
+
+def test_search_allows_cors_from_configured_frontend_origin() -> None:
+    response = client.get(
+        "/search",
+        params={"q": "android"},
+        headers={"Origin": "http://localhost:3000"},
+    )
+    assert response.headers["access-control-allow-origin"] == "http://localhost:3000"

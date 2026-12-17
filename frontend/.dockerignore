@@ -5,6 +5,7 @@ coverage/
 test-results/
 playwright-report/
 e2e/
+e2e-compose/
 *.test.ts
 *.test.tsx
 .env*
