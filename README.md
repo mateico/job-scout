@@ -21,7 +21,8 @@ FastAPI's `TestClient`, the frontend with Playwright.
 - `frontend/` — Next.js app.
 - `docs/adr/` — one ADR per significant decision.
 - `docs/specs/` — spec template and specs for non-trivial changes.
-- `.github/` — PR template, CI workflows (added in PR 5).
+- `.github/` — PR template, CI workflows.
+- `.claude/` — agent rails: permissions, hooks, `/new-source` command.
 
 ## Running it
 
@@ -37,9 +38,9 @@ run with `podman compose up --build`.
 
 ## Status
 
-Phase 0 (walking skeleton + factory rails) is in progress: repo/conventions, backend
-skeleton, frontend skeleton and Docker are in place. CI/CD and agent rails (PR 5, PR 6)
-are next; see [docs/ROADMAP.md](docs/ROADMAP.md) for the full PR list.
+Phase 0 (walking skeleton + factory rails) is done: repo/conventions, backend
+skeleton, frontend skeleton, Docker, CI/CD and agent rails are all in place. See
+[docs/ROADMAP.md](docs/ROADMAP.md) for what's next (Phase 1: first real job source).
 
 ## Conventions
 
