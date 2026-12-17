@@ -59,10 +59,10 @@ Build the factory before the product. **Done when:** `docker compose up` shows a
 
 One PR per step, so you practice the PR → CI → merge loop from day one:
 
-- [ ] **PR 1, repo and conventions:** monorepo (`backend/`, `frontend/`, `docs/adr/`, `docs/specs/`, `.github/`), protected `main`, branch per feature, Conventional Commits, PR template, `.env.example`, pre-commit.
-- [ ] **PR 2, backend skeleton:** uv + lockfile, FastAPI `/health` and `/search?q=`, `JobSource` interface + `FakeSource`, Pydantic models, settings, structured logging; tests with pytest, ruff, pyright.
-- [ ] **PR 3, frontend skeleton:** Next.js search box + results list, typed API client, ESLint, type check, Vitest, one Playwright end-to-end test.
-- [ ] **PR 4, Docker:** multi-stage Dockerfile per service, non-root user, healthcheck, `compose.yaml`.
+- [x] **PR 1, repo and conventions:** monorepo (`backend/`, `frontend/`, `docs/adr/`, `docs/specs/`, `.github/`), protected `main`, branch per feature, Conventional Commits, PR template, `.env.example`, pre-commit.
+- [x] **PR 2, backend skeleton:** uv + lockfile, FastAPI `/health` and `/search?q=`, `JobSource` interface + `FakeSource`, Pydantic models, settings, structured logging; tests with pytest, ruff, pyright.
+- [x] **PR 3, frontend skeleton:** Next.js search box + results list, typed API client, ESLint, type check, Vitest, one Playwright end-to-end test.
+- [x] **PR 4, Docker:** multi-stage Dockerfile per service, non-root user, healthcheck, `compose.yaml`.
 - [ ] **PR 5, CI/CD:** GitHub Actions jobs for backend (ruff → pyright → pytest + coverage), frontend (lint → typecheck → test → build), e2e (compose + Playwright) and docker build; push images to GHCR on version tags; Dependabot, secret scanning, required checks.
 - [ ] **PR 6, agent rails:** `CLAUDE.md` files, `.claude/settings.json` permissions, hooks, `/new-source` command, spec template.
 
