@@ -9,6 +9,8 @@ uv run pytest                                    # tests
 uv run ruff check . && uv run ruff format .      # lint + format
 uv run pyright                                   # type check
 uv run uvicorn job_scout.api.app:app --reload    # dev server
+uv run alembic upgrade head                      # create/update the SQLite DB
+uv run alembic revision --autogenerate -m "..."  # new migration after a model change
 ```
 
 ## Conventions specific to this service
@@ -22,6 +24,9 @@ uv run uvicorn job_scout.api.app:app --reload    # dev server
   `os.environ` directly.
 - Route handlers in `api/app.py` stay thin: validate input, call a pipeline module,
   return a Pydantic model. Business logic belongs in the module, not the route.
+- Storage lives in `storage/` (SQLAlchemy + Alembic). `upsert_jobs` dedupes on
+  `(source, source_id)` — a model change there needs a new migration
+  (`alembic revision --autogenerate`), checked in alongside the code change.
 - A hook runs `ruff format` and the test suite after every edit to a file under this
   directory (see root `.claude/settings.json`); a failing test is reported back, not
   silently skipped.
