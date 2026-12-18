@@ -8,6 +8,7 @@ class Settings(BaseSettings):
     log_level: str = "INFO"
     anthropic_api_key: str | None = None
     cors_origins: list[str] = ["http://localhost:3000"]
+    greenhouse_board_tokens: list[str] = []
 
 
 settings = Settings()

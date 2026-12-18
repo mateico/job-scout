@@ -1,0 +1,86 @@
+{
+  "jobs": [
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/acme/jobs/1111111?gh_jid=1111111",
+      "internal_job_id": 2222221,
+      "location": { "name": "Remote - Latin America" },
+      "metadata": null,
+      "id": 1111111,
+      "updated_at": "2026-12-10T09:00:00-05:00",
+      "requisition_id": "2026-001",
+      "title": "Senior Android Engineer",
+      "company_name": "Acme Corp",
+      "first_published": "2026-12-01T09:00:00-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;We are looking for a &lt;strong&gt;Senior Android Engineer&lt;/strong&gt; to join our mobile team.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Kotlin&lt;/li&gt;&lt;li&gt;Jetpack Compose&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;",
+      "departments": [
+        { "id": 1001, "name": "Engineering", "child_ids": [], "parent_id": null }
+      ],
+      "offices": [
+        { "id": 2001, "name": "Remote", "location": null, "child_ids": [], "parent_id": null }
+      ],
+      "data_compliance": [
+        { "type": "gdpr", "requires_consent": false }
+      ],
+      "include_ai_disclaimer": false,
+      "ai_disclaimer": null,
+      "ai_opt_out_request_url": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/acme/jobs/1111222?gh_jid=1111222",
+      "internal_job_id": 2222222,
+      "location": { "name": "Montevideo, Uruguay" },
+      "metadata": null,
+      "id": 1111222,
+      "updated_at": "2026-12-05T09:00:00-05:00",
+      "requisition_id": "2026-002",
+      "title": "Android Developer, Payments",
+      "company_name": "Acme Corp",
+      "first_published": "2026-11-20T09:00:00-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Build the payments SDK for our Android app.&lt;/p&gt;&lt;/div&gt;",
+      "departments": [
+        { "id": 1001, "name": "Engineering", "child_ids": [], "parent_id": null }
+      ],
+      "offices": [
+        { "id": 2002, "name": "Montevideo", "location": null, "child_ids": [], "parent_id": null }
+      ],
+      "data_compliance": [
+        { "type": "gdpr", "requires_consent": false }
+      ],
+      "include_ai_disclaimer": false,
+      "ai_disclaimer": null,
+      "ai_opt_out_request_url": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/acme/jobs/1111333?gh_jid=1111333",
+      "internal_job_id": 2222223,
+      "location": { "name": "Remote - Global" },
+      "metadata": null,
+      "id": 1111333,
+      "updated_at": "2026-12-01T09:00:00-05:00",
+      "requisition_id": "2026-003",
+      "title": "Backend Engineer, Python",
+      "company_name": "Acme Corp",
+      "first_published": "2026-11-15T09:00:00-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Work on our core Python backend.&lt;/p&gt;&lt;/div&gt;",
+      "departments": [
+        { "id": 1001, "name": "Engineering", "child_ids": [], "parent_id": null }
+      ],
+      "offices": [
+        { "id": 2001, "name": "Remote", "location": null, "child_ids": [], "parent_id": null }
+      ],
+      "data_compliance": [
+        { "type": "gdpr", "requires_consent": false }
+      ],
+      "include_ai_disclaimer": false,
+      "ai_disclaimer": null,
+      "ai_opt_out_request_url": null
+    }
+  ],
+  "meta": { "total": 3 }
+}

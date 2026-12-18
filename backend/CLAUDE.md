@@ -18,6 +18,10 @@ uv run alembic revision --autogenerate -m "..."  # new migration after a model c
 - A new job source implements the `JobSource` protocol (`src/job_scout/sources/base.py`):
   one `search(query) -> list[Job]` method, nothing else. Use `/new-source <name>` to
   scaffold one.
+- A source that calls a real API (e.g. `sources/greenhouse.py`) takes an optional
+  `httpx.AsyncClient` in its constructor so tests can inject one backed by
+  `httpx.MockTransport` against a saved fixture under `tests/fixtures/<source>/` —
+  no real network calls in the test suite.
 - Pydantic models live in `models.py` and sit at every boundary (API responses,
   `JobSource` results) — don't pass raw dicts between modules.
 - Config goes through `settings.py` (`pydantic-settings`, reads `.env`), never
