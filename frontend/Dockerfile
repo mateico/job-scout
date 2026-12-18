@@ -1,6 +1,7 @@
 # syntax=docker/dockerfile:1
-FROM node:26-slim AS base
-RUN corepack enable
+
+FROM node:22-slim AS base
+RUN npm install -g corepack@latest && corepack enable
 
 FROM base AS deps
 WORKDIR /app
