@@ -41,17 +41,17 @@ deduped set of real postings instead of re-fetching and discarding them.
 
 ## Acceptance criteria
 
-- [ ] `jobs` table created via an Alembic migration (`alembic upgrade head` works
+- [x] `jobs` table created via an Alembic migration (`alembic upgrade head` works
       from a fresh DB).
-- [ ] Upserting the same `(source, source_id)` twice results in one row, with
+- [x] Upserting the same `(source, source_id)` twice results in one row, with
       `last_seen_at` advanced and `first_seen_at` unchanged.
-- [ ] Upserting a new `(source, source_id)` inserts a new row.
-- [ ] `GreenhouseSource.search(query)` returns `Job` objects parsed from a saved
+- [x] Upserting a new `(source, source_id)` inserts a new row.
+- [x] `GreenhouseSource.search(query)` returns `Job` objects parsed from a saved
       fixture, filtered by `query` against title (case-insensitive substring).
-- [ ] `/search` persists fetched jobs via the storage layer as a side effect and
+- [x] `/search` persists fetched jobs via the storage layer as a side effect and
       still returns them in the response (shape unchanged from the client's
       point of view).
-- [ ] All existing tests, lint, and type checks stay green; new modules covered
+- [x] All existing tests, lint, and type checks stay green; new modules covered
       by their own tests.
 
 ## Test plan
